@@ -1,10 +1,12 @@
 {
-    "dependencies": {
-        "settings": 2
-    },
-    "id_name": "startup",
-    "version": 1,
+    "id": "startup",
+    "version": "1.2.0",
     "author": "tom",
     "name": "Startup commands",
+    "dependencies": [],
+    "minCliVersion": "2.2.0",
+    "minPhpVersion": "8.3.0",
+    "operatingSystems": [],
+    "architectures": [],
     "description": ""
 }
